@@ -1,0 +1,56 @@
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+body{
+    background: black;
+    color: white;
+}
+
+#topo-pagina{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img-perfil{
+    text-align: center;
+    width: 300px;
+    height: 300px;
+    border-radius: 200px;
+}
+
+.area-texto{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 1.5em;
+}
+
+#tecnologias {
+font-size: 1.2em;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 10px;
+}
+
+
+li{
+    list-style: none;
+    margin-top: 10px;
+}
+
+footer{
+    font-family: 'Poppins';
+    text-align: center;
+}
+
+.fade-in {
+    opacity: 0;
+    animation: aparecer 10s ease forwards;
+}
